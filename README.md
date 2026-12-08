@@ -18,4 +18,5 @@ provides information for beginner gamers.
 
 ## Status
 
-Part 1: Planning and initial development.
+Part 2: Website development completed.
+Prepared for publication using GitHub Pages.
