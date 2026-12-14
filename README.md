@@ -16,7 +16,10 @@ provides information for beginner gamers.
 - HTML
 - CSS
 
-## Status
+## Week 14 SEO Improvements
 
-Part 2: Website development completed.
-Prepared for publication using GitHub Pages.
+- Updated all three page titles to be more descriptive.
+- Added unique meta descriptions to each page.
+- Improved headings using relevant gaming keywords.
+- Improved link descriptions.
+- Created a website sitemap and promotion plan.
